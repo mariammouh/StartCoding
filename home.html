@@ -1,0 +1,492 @@
+<!DOCTYPE html >
+<html lang="en">
+<head>
+<meta charset=" UTF-8">
+<meta http-equiv="X-UA-Compatile" content="IE=edge">
+<meta name="viewport" content ="width=device-width,initial-scale=1.0">
+<title>HOME</title>
+<style>
+    @import url("https://fonts.googleapis.com/css2,family-Nunito:wght@200;300;400;500;600display-swap");
+*{ margin: 0;
+    padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+    } 
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background-color:white;
+}
+
+
+header {
+    height: 40;
+    background:transparent;
+    height: 80px;
+    /*animation: header 10s linear infinite;*/
+    position: absolute;
+     top: 0;
+      left: 0;
+       width: 100%;
+        padding: 20px 100px;
+          display:flex; 
+          justify-content: space-between;
+          align-items: center;
+           z-index: 99;} 
+.logo{
+            font-size: 65px;
+            height: 30%;
+            position: left 20;
+            margin-top: -6%;
+            width: 20%; 
+           
+}
+
+@keyframes header {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 0%; }
+} 
+        
+    
+.logo img{
+    width: 50px;
+    height: 50px;
+}
+.im2{
+    width: 100px;
+}
+
+ .hh{
+    display: inline-block;
+ }
+   .navigation .btnLogin{
+    text-decoration: none; 
+    position:relative;
+     width: 130px;
+     display: block;
+     height: 50px;
+   
+     opacity:0,5;
+     border: 2px solid;
+     border-color: transparent;
+     outline: none;
+     border-radius: 120px;
+     cursor: pointer;
+     font-size: 1.1em;
+     color: #fff;
+     background: rgb(238,174,202);
+     background: radial-gradient(circle,white , rgba(238,174,202,1) 0%, rgb(168, 201, 240) ,white 100%);
+     font-weight: 560;
+     margin-left: 30px; 
+     transition: .5s;
+   }  
+ .navigation .btnLogin-popup {
+    text-decoration: none; 
+    position:relative;
+     width: 130px;
+     display: block;
+     height: 50px;
+     background:transparent;
+     opacity:0,5;
+     border: 2px solid;
+     border-color: transparent;
+     outline: none;
+     border-radius: 120px;
+     cursor: pointer;
+     font-size: 1.3em;
+     color: white;
+     font-weight: 540;
+     margin-left: 35px; 
+     transition: .5s;
+
+   
+ }
+ .navigation .btnLogin-popup:hover {
+     color:  #ee27b2;
+     color: #fff;
+     text-align: center;
+     animation: second .5s ease-in-out infinite alternate;
+   }
+   
+  
+ .log{
+  cursor: pointer;
+  width: 30px;
+  margin-left: 30px;
+ }
+ 
+ .every {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  justify-content: space-between;
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+  display: flex;
+  padding: 30px 10% 0; 
+background:url("sp.png")no-repeat;
+background-size: 102.5% 100%;
+ }
+ .text{
+    position: absolute ;
+    height: 600px;
+    width: 200px;
+  
+    display: block;
+ }
+ .first{
+    font-size: 30px;
+    font-weight: 200;
+    text-shadow: 20px;
+    color: rgb(103, 112, 245);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}  
+.second{
+        font-size: 40px;
+        color: rgb(235, 87, 136);
+        text-align: center;
+     /*   animation: second 1s ease-in-out infinite alternate;
+      }
+      
+      @-webkit-keyframes second {
+        from {
+          text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #95b8f8, 0 0 50px #cc6cf1, 0 0 60px #e60073, 0 0 70px #e60073;
+        }
+        
+        to {
+          text-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #f00e7f, 0 0 50px #8346f5, 0 0 60px #7354fc, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+        }*/
+      }
+
+.third{font-size: 60px;
+    font-weight: 200;
+    text-shadow: 20px;
+    color: rgb(103, 112, 245);
+    font-family:Georgia, 'Times New Roman', Times, serif;}
+ .text h2{
+    color:rgb(103, 112, 245);
+ }
+ .TEST{
+    color: rgb(235, 87, 136);
+ }
+ .logo img{
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+ }
+
+.anim{
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    color: #fff;
+    text-align:center;
+height: 600px;
+padding-top: 30px;
+}
+.cst{
+    position: absolute;
+    
+}
+.loginn{
+    width: 200px;
+    height: 50px;
+    color: rgb(235, 87, 136);
+    border: none;
+    font-size: 1.5em;
+    border-radius: 30px;
+    border-top-right-radius: 0%;
+    background: white;
+
+}
+
+.loginn:hover{
+    color: rgb(235, 87, 136);
+    background-color: white;
+    text-align: center;
+    border-top-right-radius: 30px;
+    box-shadow: 0 0 30px 15px #9bd0ec;
+  }
+
+ .every1{
+    background: linear-gradient(-45deg, #f375f3, #93a5f7);
+    background-size: 100%;
+    width: 100%;
+    text-align: center;
+    padding-top: 100px;
+ }
+.every1 h1{
+    font-family: Bookman, URW Bookman L, serif;
+    color: rgb(34, 27, 97);
+    font-size: em;
+    text-decoration:underline;
+
+}
+
+ .language{
+    display: flex;
+    justify-content: center;
+
+    border: 10px;
+
+ }  
+ 
+ .language div{
+    position: relative;
+   /* width: 300px;
+    height: 200px;*/
+
+    
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #000;
+    position: relative;
+    width: 350px;
+    height: 450px;
+    background-color:white; 
+    padding: 20px;
+display: inline-block;
+    text-align: center;
+    margin: 22px;
+
+overflow: hidden;
+transition: transform 0.3s ease;
+box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+ }
+ 
+
+ .language div:hover  {
+  background-color: rgb(34, 27, 97);
+ /* transform: scale(1.2);
+  background-size: cover;
+  background-image: url('file:///C:/Users/MOUH/Desktop/htmlimg.webp');
+  background-size: cover;
+ backdrop-filter: blur(50px);*/
+ }
+ .language div h3{
+  
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+   
+    padding: 60px;
+    font-size: 70px;
+    transition: 0.3s;
+    transform: translateY(100%);
+   margin-top: 20px;
+
+   
+   color: rgb(56, 63, 70);
+    font-family:'Times New Roman', Times, serif;
+ }
+.summary {
+ position: absolute;
+    font-size:  18px;
+    transition: opacity 0.3s;
+    display: absolute;
+top:87%;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
+
+  }
+  
+  .language div:hover .summary {
+    opacity: 0;
+    display: none;
+    visibility: hidden;
+  }
+ .language div:hover h3{
+    padding: 0px;
+    margin-top: 0;
+    transform: translateY(0%);
+    color: azure;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+ .language div .hidden-paragraph {
+    display: none;
+    visibility: hidden;
+  }
+  
+  .language div:hover .hidden-paragraph {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+  }
+  .language div:hover img{
+    visibility: hidden;
+    opacity: 1;
+  }
+  .language div img {
+    filter: blur(0.5px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.3s ease-in-out;
+  }
+ .hidden-paragraph {
+    line-height:1.5;
+    text-align:center;
+    display: contents;
+    font-family: 'Arial', sans-serif;
+    font-size: 20px;
+ color: white;
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    padding: 10px;
+    transition:  opacity 1.5s;
+    opacity: 1;
+ }
+
+
+
+
+ .container {
+  background-color: #e8c8f5;
+  padding: 50px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 5px 5px rgba(0, 0, 0, 0.4);
+  height: 200px;
+}
+
+.texton {
+  font-size: 25px;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  
+}
+
+.btn {
+  
+  background-color: #8b5ab9;
+  color: white;
+  padding: 10px 20px;
+  border: 5px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #891f8d;
+  transform: scale(1.1);
+}
+
+
+
+
+.footer {
+  background-color: #333;
+  background-image: url(back1.jpeg);
+  color: white;
+  text-align: center;
+  padding: 22px;
+  width: 100%;
+  height: 100px;
+
+}
+
+.footer p {
+  padding: 20px;
+  font-size: 22px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.5);
+}
+</style>
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body><header class="header">
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/187/187861.png?w=740&t=st=1687267480~exp=1687268080~hmac=07da9325ccff811b2e9002b8a2685225f96dc1c0a54823341870f80a28e15f4c">  
+      
+ </div>
+    <div class="navigation">
+       <div class="hh"> <button type="button" onclick="hey1()" class="btnLogin-popup " > Home</button></div>
+       <div class="hh" > <button type="button" onclick="hey2()" class="btnLogin-popup">Contact</button></div>
+       <div class="hh" > <button type="button" onclick="hey3()" class="btnLogin-popup">About Us</button></div>
+    </div>
+    <div >
+      <a href="signup.html"><img class="log"
+        src="https://cdn-icons-png.flaticon.com/512/1053/1053209.png?w=740&t=st=1687202426~exp=1687203026~hmac=b1708159934c2d6e1a2c9d2fc48351b0e97297b66b6ed2753d46e326dfdb00f4"
+        alt="LogIn"></a>
+    <a href="signup.html"><img class="log"
+        src="https://cdn-icons-png.flaticon.com/512/1179/1179403.png?w=740&t=st=1687203216~exp=1687203816~hmac=8c339e6e66dea72a31aa528dbc3669cbe2fbd9ae438623e2bb3b7ff7ccc9bfff"
+        alt="SignUp"></a>
+       </div>
+    </header>
+    <section class="every">
+    <div class="text">
+      <div> <h6><span class="first">Start</span><span class="second">Coding</span><span class="third">.</span></h6></div>
+      <br><br><br><br><br><br>
+<div class="cst"><h3><span class="anim"></span></h3><div>
+<br><br><br>
+<h2>The next step is <span class="TEST"> Coding</span> .<br>Now , Take your time & <br> <span class="TEST">Test Yourself</span></h2>
+    <br><br><button class="loginn">--LogIn--</button>
+
+</div></section>
+<section class="every1"><br><br><h1>OUR COURSES</h1> <br><br><br><br>
+    <div class="language" >
+    
+      <div class="html" >
+        <img src="Capture.PNG">
+        <h3>HTML </h3>    
+        <br>
+        <p class="summary">HTML is a language used for creating web pages.</p>
+        <p class="hidden-paragraph" >HTML is the building blocks of a webpage, using tags to structure and organize content. It's like Lego for the web, with each tag serving a specific purpose, such as headings, paragraphs, images, and links.</p>
+        </div>
+     <br>
+    <br><br><br><br>
+    <div class="css">
+      <img src="o.PNG" alt="html img" class="hidden-image" alt="html img" class="hidden-image">
+        <h3>CSS </h3>
+        <br>
+        <p class="summary">CSS is used for styling and formatting the appearance of web pages.</p>
+        <p class="hidden-paragraph">CSS is the stylist for web pages, making them visually appealing. It changes colors, fonts, layouts, and more. It's like giving your HTML a makeover, selecting elements and applying styles to make your webpage attractive and stylish.</p>
+    </div>
+    <br>
+    <br><br><br>
+    <br>
+    <div class="js">
+      <img src="oo.PNG" alt="html img" class="hidden-image">
+        <h3>JS</h3>
+        <br>
+        <p class="summary">JavaScript adds interactivity and dynamic behavior to web pages.</p>
+        <p class="hidden-paragraph">Java Script adds interactivity to web pages. It makes things happen when buttons are clicked, elements are animated, and forms are validated. It's like a smart assistant that responds to user interactions,making your webpage engaging and  interactive.</p>
+    </div></div>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <div class="container">
+      <p class="texton">Are you not fimiliar with those languages ? click here to learn the basics .</p>
+      <button class="btn" onclick="learnpage()">Learn here</button>
+    </div>
+ 
+    
+
+</section>
+
+<footer class="footer">
+  <p >&copy; 2023 Hajar Oularbi & Mariam Mouh / SmartSolus / EST-Agadir.</p>
+</footer>
+</body>
+<script src="main.js" ></script>
+<script>
+    function hey1(){
+      window.location.href="home.html";
+    }</script><script>
+    function hey2(){
+      window.location.href="contact.html";
+    }</script><script>
+    function hey3(){
+      window.location.href="aboutus.html";
+    }</script>
+<script>
+  function learnpage(){
+    window.location.href="somesite.html";
+  }</script>
+ </html>
